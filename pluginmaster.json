@@ -1,0 +1,36 @@
+[
+    {
+        "Author":  "Clair-songs",
+        "Name":  "BigDebuffAlert",
+        "InternalName":  "BigDebuffAlert",
+        "AssemblyVersion":  "0.4.0.0",
+        "Description":  "Makes the buffs and debuffs you applied bigger on the target bar, so your own DoTs stand out. Plays a warning sound a few seconds before one of your DoTs runs out on your target (or your focus target, or every enemy you\u0027ve hit). Choose from seven built-in sounds or the game\u0027s \u003cse.1\u003e to \u003cse.16\u003e sounds, and pick which debuffs to watch. Optional extras: a countdown tick each second, a different sound for each DoT, a separate sound when a DoT falls off, and one sound when several DoTs run low together. Off in PvP by default.",
+        "Punchline":  "Bigger icons for your own debuffs, and a warning sound before your DoTs run out.",
+        "ApplicableVersion":  "any",
+        "RepoUrl":  "https://github.com/Clair-songs/BigDebuffAlert",
+        "Tags":  [
+                     "debuff",
+                     "dot",
+                     "buff",
+                     "sound",
+                     "alert",
+                     "target",
+                     "interface"
+                 ],
+        "DalamudApiLevel":  15,
+        "LoadRequiredState":  0,
+        "LoadSync":  false,
+        "LoadPriority":  0,
+        "CanUnloadAsync":  false,
+        "AcceptsFeedback":  false,
+        "IsHide":  false,
+        "IsTestingExclusive":  false,
+        "DownloadCount":  0,
+        "LastUpdate":  1796163763,
+        "DownloadLinkInstall":  "https://raw.githubusercontent.com/Clair-songs/BigDebuffAlert/main/plugins/BigDebuffAlert/latest.zip",
+        "DownloadLinkUpdate":  "https://raw.githubusercontent.com/Clair-songs/BigDebuffAlert/main/plugins/BigDebuffAlert/latest.zip",
+        "DownloadLinkTesting":  "https://raw.githubusercontent.com/Clair-songs/BigDebuffAlert/main/plugins/BigDebuffAlert/latest.zip",
+        "IconUrl":  "https://raw.githubusercontent.com/Clair-songs/BigDebuffAlert/main/images/icon.png",
+        "Changelog":  "First public release.\n- Bigger icons for your own buffs and debuffs on the target bar (1x to 3x).\n- A warning sound before your DoTs run out, with seven built-in sounds or the game\u0027s \u003cse.1\u003e to \u003cse.16\u003e.\n- Watch your target, target and focus target, or every enemy you\u0027ve hit.\n- Optional sound when a DoT falls off, a different sound per DoT, a countdown tick, and one sound when several DoTs run low together.\n- Off in PvP by default."
+    }
+]

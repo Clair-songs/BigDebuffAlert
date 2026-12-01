@@ -1,0 +1,22 @@
+<Project Sdk="Dalamud.NET.Sdk/15.0.0">
+  <PropertyGroup>
+    <Version>0.4.0.0</Version>
+    <Description>Bigger icons for your own debuffs on the target bar, plus a warning sound when your DoTs are about to run out.</Description>
+    <PackageProjectUrl>https://github.com/Clair-songs/BigDebuffAlert</PackageProjectUrl>
+    <PackageLicenseExpression>AGPL-3.0-or-later</PackageLicenseExpression>
+    <IsPackable>false</IsPackable>
+    <Nullable>enable</Nullable>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <!-- Error messages show /_/BigDebuffAlert/File.cs instead of the folder on the computer that built it. -->
+    <PathMap>$(MSBuildProjectDirectory)=/_/BigDebuffAlert</PathMap>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="NAudio" Version="2.2.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Plugin icon: a 128 px square crop of images\icon-source.jpg, shrunk in two smooth steps so the whiskers don't speckle at 64 px. Dalamud shows a dev plugin's images\icon.png. -->
+    <None Include="images\icon.png" CopyToOutputDirectory="PreserveNewest" Link="images\icon.png" />
+  </ItemGroup>
+</Project>
